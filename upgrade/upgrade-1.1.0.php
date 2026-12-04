@@ -23,7 +23,7 @@ function upgrade_module_1_1_0(M4p_AdvancedPopup $module): bool
     $columns = array_column(Db::getInstance()->executeS('SHOW COLUMNS FROM `' . $table . '`') ?: [], 'Field');
 
     if (!in_array('pages', $columns, true)
-        && !Db::getInstance()->execute('ALTER TABLE `' . $table . '` ADD `pages` VARCHAR(16) NOT NULL DEFAULT \'' . M4pPopup::PAGES_HOME . '\' AFTER `delay`')) {
+        && !Db::getInstance()->execute('ALTER TABLE `' . $table . '` ADD `pages` VARCHAR(16) NOT NULL DEFAULT \'home\' AFTER `delay`')) {
         return false;
     }
     if (!in_array('repeat_days', $columns, true)
