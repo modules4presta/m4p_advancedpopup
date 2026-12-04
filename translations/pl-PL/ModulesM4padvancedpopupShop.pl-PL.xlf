@@ -2,6 +2,30 @@
 <xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
   <file original="module" source-language="en-US" target-language="pl-PL" datatype="plaintext">
     <body>
+      <trans-unit id="d4501462f2aa37cf34a6ab271bc8278c">
+        <source>The form has expired. Reload the page and try again.</source>
+        <target>Formularz wygasł. Odśwież stronę i spróbuj ponownie.</target>
+      </trans-unit>
+      <trans-unit id="a64456e67ddef52b389c0a97d1b26051">
+        <source>Sent. Check your inbox at %email%.</source>
+        <target>Wysłane. Sprawdź skrzynkę %email%.</target>
+      </trans-unit>
+      <trans-unit id="dd95ac1d6471a6d260ff40a6c32eed59">
+        <source>This offer has ended.</source>
+        <target>Ta oferta już się skończyła.</target>
+      </trans-unit>
+      <trans-unit id="400d44a83bf86ca44d16ccd56f910534">
+        <source>Enter a valid e-mail address, e.g. orders@yourcompany.com.</source>
+        <target>Wpisz poprawny adres e-mail, np. zakupy@twojafirma.pl.</target>
+      </trans-unit>
+      <trans-unit id="7eb1dcb27e02d550672e76a4974704ae">
+        <source>Tick the consent to receive the file.</source>
+        <target>Zaznacz zgodę na wysłanie pliku.</target>
+      </trans-unit>
+      <trans-unit id="fe713ea405775df8b6298c0ab87ee96d">
+        <source>The e-mail could not be sent. Try again later.</source>
+        <target>Nie udało się wysłać e-maila. Spróbuj ponownie później.</target>
+      </trans-unit>
       <trans-unit id="24efa7ee4511563b16144f39706d594f">
         <source>Notice</source>
         <target>Powiadomienie</target>
@@ -9,6 +33,38 @@
       <trans-unit id="d3d2e617335f08df83599665eef8a418">
         <source>Close</source>
         <target>Zamknij</target>
+      </trans-unit>
+      <trans-unit id="4d01e82dfb57dcdc8e8c997db4a66219">
+        <source>Sending…</source>
+        <target>Wysyłanie…</target>
+      </trans-unit>
+      <trans-unit id="08ba0fef70c619838bd11587d80952b9">
+        <source>We will send it to %email%.</source>
+        <target>Wyślemy na adres %email%.</target>
+      </trans-unit>
+      <trans-unit id="7599d9ed90700abac4767d2ef197300f">
+        <source>Business e-mail</source>
+        <target>E-mail firmowy</target>
+      </trans-unit>
+      <trans-unit id="37b0f442d0b10b526c2e2df48cca62bb">
+        <source>e.g. orders@yourcompany.com</source>
+        <target>np. zakupy@twojafirma.pl</target>
+      </trans-unit>
+      <trans-unit id="4550def61686fc76b0e50415b35b6f6e">
+        <source>Send me the file</source>
+        <target>Wyślij mi plik</target>
+      </trans-unit>
+      <trans-unit id="cdf360256e99466656e16e29dec9b7df">
+        <source>Questions about the range or deliveries? Reply to this message or visit %shop%.</source>
+        <target>Pytania o asortyment albo dostawy? Odpowiedz na tę wiadomość albo zajrzyj na %shop%.</target>
+      </trans-unit>
+      <trans-unit id="daa5b9f9899c075db3db5367e9f56fa0">
+        <source>The file you asked for is attached to this e-mail.</source>
+        <target>Zamówiony plik jest w załączniku tej wiadomości.</target>
+      </trans-unit>
+      <trans-unit id="08eb76f99d89eeb63c055ca119f518bc">
+        <source>Too many requests. Try again in %minutes% min.</source>
+        <target>Za dużo zgłoszeń. Spróbuj ponownie za %minutes% min.</target>
       </trans-unit>
     </body>
   </file>

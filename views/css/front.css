@@ -8,16 +8,22 @@
 
 .m4p-popup-open {
     overflow: hidden;
+    padding-right: var(--m4p-popup-scrollbar, 0);
 }
 .m4p-popup {
     width: min(640px, 100% - 32px);
     max-height: calc(100dvh - 32px);
-    padding: 28px 26px;
+    padding: 0;
     overflow: auto;
     border: 0;
     border-radius: 10px;
     background: #fff;
+    color: #222;
     box-shadow: 0 20px 60px rgba(0, 0, 0, .3);
+}
+/* An open dialog stays visible even when a theme hides .m4p-popup (stylesheets written for 1.0.x did). */
+.m4p-popup[open] {
+    display: block;
 }
 .m4p-popup:focus {
     outline: none;
@@ -25,28 +31,62 @@
 .m4p-popup::backdrop {
     background: rgba(0, 0, 0, .55);
 }
+.m4p-popup__body {
+    display: grid;
+    gap: 14px;
+    padding: 28px 26px;
+}
 .m4p-popup__close {
     position: absolute;
     top: 10px;
     right: 10px;
-    width: 36px;
-    height: 36px;
-    border: 0;
-    border-radius: 50%;
-    background: transparent;
-    font-size: 28px;
-    line-height: 1;
-    color: #333;
+    z-index: 1;
+    display: grid;
+    place-items: center;
+    width: var(--control-h-sm, 40px);
+    height: var(--control-h-sm, 40px);
+    padding: 0;
+    border: 1px solid #ddd;
+    border-radius: var(--r-sm, 4px);
+    background: #fff;
+    color: #222;
     cursor: pointer;
 }
 .m4p-popup__close:hover,
 .m4p-popup__close:focus-visible {
     background: #f2f2f2;
 }
+.m4p-popup__media img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+.m4p-popup__tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.m4p-popup__tags li {
+    padding: 4px 8px;
+    border-radius: 6px;
+    background: #f2f2f2;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.3;
+}
 .m4p-popup__title {
-    margin: 0 40px 14px 0;
+    margin: 0;
+    padding-right: 40px;
     font-size: 24px;
     line-height: 1.25;
+}
+.m4p-popup--has-media .m4p-popup__title {
+    padding-right: 0;
 }
 .m4p-popup__content img {
     max-width: 100%;
@@ -56,8 +96,156 @@
     margin-bottom: 0;
 }
 .m4p-popup__cta {
-    display: inline-block;
-    margin-top: 18px;
+    justify-self: start;
+}
+
+/* Form of a "file for an e-mail address" campaign */
+.m4p-popup__form {
+    display: grid;
+    gap: 12px;
+    margin: 0;
+}
+.m4p-popup__field {
+    display: grid;
+    gap: 6px;
+}
+.m4p-popup__field label {
+    font-size: 13px;
+}
+.m4p-popup__field input {
+    width: 100%;
+    min-width: 0;
+}
+.m4p-popup__check {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.45;
+    cursor: pointer;
+}
+.m4p-popup__check input {
+    flex: none;
+    width: 18px;
+    height: 18px;
+    margin: 1px 0 0;
+}
+.m4p-popup__account {
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+.m4p-popup__status {
+    margin: 0;
+    font-size: 14px;
+}
+.m4p-popup__status[hidden],
+.m4p-popup__status-icon {
+    display: none;
+}
+.m4p-popup__status-text {
+    margin: 0;
+}
+.m4p-msg--success > .m4p-popup__status-icon--success,
+.m4p-msg--danger > .m4p-popup__status-icon--danger {
+    display: block;
+    flex: none;
+}
+/* Fallback for themes without the m4p-msg component; :where() lets the theme's rules win. */
+:where(.m4p-popup__status.m4p-msg) {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 12px 16px;
+    border-radius: var(--r-md, 6px);
+    background: var(--success-bg, #e6f4ec);
+    color: var(--text, #1c1c1a);
+}
+:where(.m4p-popup__status.m4p-msg--danger) {
+    background: var(--danger-bg, #fbeceb);
+}
+:where(.m4p-popup__status.m4p-msg--success .m4p-popup__status-icon) {
+    color: var(--success, #1a7a3e);
+}
+:where(.m4p-popup__status.m4p-msg--danger .m4p-popup__status-icon) {
+    color: var(--danger-strong, #c0392b);
+}
+.m4p-popup__submit {
+    display: inline-flex;
+    gap: 8px;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+.m4p-popup__note {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.45;
+    opacity: .8;
+}
+.m4p-popup__form.is-done > :not(.m4p-popup__status) {
+    display: none;
+}
+.m4p-popup__trap {
+    position: absolute;
+    left: -10000px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
+/* Side panel: the right edge on a computer, a sheet from the bottom on a phone. */
+.m4p-popup--panel {
+    /* 100% - 100vw reaches into a scrollbar gutter the theme keeps reserved (scrollbar-gutter: stable). */
+    inset: 0 min(0px, 100% - 100vw) 0 auto;
+    width: min(460px, 100%);
+    max-width: none;
+    height: 100dvh;
+    max-height: none;
+    margin: 0;
+    border-radius: 0;
+}
+.m4p-popup--panel::backdrop {
+    background: rgba(0, 0, 0, .3);
+}
+@media (max-width: 719px) {
+    .m4p-popup--panel {
+        inset: auto 0 0;
+        width: 100%;
+        height: auto;
+        max-height: 92dvh;
+        border-radius: var(--r-lg, 10px) var(--r-lg, 10px) 0 0;
+        padding-bottom: env(safe-area-inset-bottom);
+    }
+    .m4p-popup--panel .m4p-popup__media img {
+        aspect-ratio: 3 / 1;
+    }
+    .m4p-popup--panel .m4p-popup__body {
+        gap: 10px;
+        padding: 14px 16px 20px;
+    }
+}
+@media (prefers-reduced-motion: no-preference) {
+    .m4p-popup[open] {
+        animation: m4p-popup-in .28s cubic-bezier(.2, .7, .2, 1) both;
+    }
+    .m4p-popup--panel[open] {
+        animation-name: m4p-popup-side;
+    }
+}
+@media (prefers-reduced-motion: no-preference) and (max-width: 719px) {
+    .m4p-popup--panel[open] {
+        animation-name: m4p-popup-up;
+    }
+}
+@keyframes m4p-popup-in {
+    from { opacity: 0; transform: translateY(12px); }
+}
+@keyframes m4p-popup-side {
+    from { transform: translateX(100%); }
+}
+@keyframes m4p-popup-up {
+    from { transform: translateY(100%); }
 }
 
 /* A banner campaign is a single image, which the back-office editor usually wraps in a paragraph or

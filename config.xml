@@ -2,8 +2,8 @@
 <module>
 	<name>m4p_advancedpopup</name>
 	<displayName><![CDATA[M4P Popup Campaigns]]></displayName>
-	<version><![CDATA[1.1.0]]></version>
-	<description><![CDATA[Runs popup campaigns on the shop: your own HTML with a call to action, shown after a delay, once per session.]]></description>
+	<version><![CDATA[2.0.0]]></version>
+	<description><![CDATA[Runs popup campaigns on the shop: your own HTML with a call to action, or a file sent for an e-mail address, shown after a delay or when the visitor is leaving.]]></description>
 	<author><![CDATA[Modules4Presta]]></author>
 	<tab><![CDATA[advertising_marketing]]></tab>
 	<is_configurable>0</is_configurable>

@@ -1,8 +1,8 @@
 # M4P Popup Campaigns for PrestaShop 8 & 9
 
-**Say the one thing a visitor needs to hear – a free-shipping threshold, a trade fair, a price list going up – without editing a single template.**
+**Say the one thing a visitor needs to hear – a free-shipping threshold, a trade fair, a price list going up – or hand out a catalogue for an e-mail address, without editing a single template.**
 
-> **Meta description (149 chars):** Run popup campaigns in PrestaShop: your own HTML, a call to action, a delay and a date range. Managed from the back office. Free MIT module.
+> **Meta description (153 chars):** Popup campaigns for PrestaShop: your own HTML and a button, or a PDF sent for an e-mail address with consents. Exit intent, side panel. Free MIT module.
 
 ---
 
@@ -25,8 +25,8 @@ the browser handles the backdrop, the focus and the Escape key.
 
 ### Key features
 
-- **Home page or the whole shop** – per campaign; the whole shop leaves out the cart, the checkout
-  and the customer account
+- **Pages you choose** – per campaign, tick the page types: home, category, product, CMS, brands,
+  search, contact, cart and more; the checkout and the customer account are never covered
 - **Several campaigns at once** – ordered by position, the first one due is shown
 - **Per language** – heading, content and button label are translated like any PrestaShop text
 - **Date range** – leave both dates empty to run until you switch the campaign off
@@ -35,11 +35,18 @@ the browser handles the backdrop, the focus and the Escape key.
 - **Waits its turn** – a campaign holds back while another dialog is open or while a form field has
   focus
 - **Closes with Escape, the backdrop or the button** – no visitor is trapped
+- **A file for an e-mail address** – a catalogue or a price-free brochure sent as an attachment, with
+  a required consent and an optional newsletter consent, both stored with their wording and date
+- **When the visitor is leaving** – the pointer moves out through the top of the window, or on a phone
+  the visitor scrolls back up after reading half the page
+- **Side panel** – on the right edge, a sheet from the bottom on phones; the page stays in view
+- **Who sees it** – everyone, visitors who are not logged in, or logged-in customers
 
 ### What it does not do
 
-The module does not target by country, cart value or customer group, does not collect e-mail
-addresses and does not A/B test. It shows a message you wrote, when you said, to everyone.
+The module does not target by country, cart value or customer group and does not A/B test. E-mail
+addresses are collected only by a "File for an e-mail address" campaign, for the file and, when the
+visitor ticks it, for the newsletter of `ps_emailsubscription`.
 
 ## Compatibility
 
@@ -52,8 +59,9 @@ addresses and does not A/B test. It shows a message you wrote, when you said, to
 | Themes | Needs a theme that renders `displayBeforeBodyClosingTag` (all standard themes do) |
 | Browsers | `<dialog>`: Chrome, Edge, Firefox and Safari 15.4+. An older browser shows no popup |
 
-The module performs no core overrides. It creates two tables, `m4p_popup` and `m4p_popup_lang`, and
-drops them on uninstall.
+The module performs no core overrides. It creates three tables, `m4p_popup`, `m4p_popup_lang` and
+`m4p_popup_lead` (file requests with their consents), and drops them on uninstall together with the
+images in `img/m4p_advancedpopup/` and the files in `var/modules/m4p_advancedpopup/`.
 
 ## Installation
 
@@ -72,17 +80,29 @@ Almost everything is a property of the campaign:
 | **Enabled** | Turns the campaign on without deleting it. |
 | **Heading**, **Content (HTML)** | What the visitor reads, per language. |
 | **Button label**, **Button link** | Leave the label empty to show no button. |
-| **Delay before it appears** | Seconds counted from the visitor's first scroll, tap, key or mouse move. |
-| **Where** | The home page, or the whole shop except the cart, the checkout and the customer account. |
+| **Type** | A message with a button, or a file for an e-mail address. |
+| **Facts above the heading** | Short labels separated with `|`, e.g. `PDF, 24 pages | deliveries until 23.12`. |
+| **Image** | JPG, PNG or WEBP above the heading, stored in the shop's image formats. |
+| **File to send**, **File name for the customer** | The PDF (up to 20 MB) and the name of the attachment, also the heading of the e-mail. |
+| **E-mail subject**, **E-mail content** | The e-mail with the file, per language. `{file_title}`, `{shop_name}` and `{shop_url}` are filled in when it is sent; an empty field falls back to the file name and the default text. |
+| **Consent to receive the file**, **Newsletter consent** | The first is required; the second is optional and hidden when empty. |
+| **Send button**, **Small print under the form** | The button label and a note on who processes the address. |
+| **Delay before it appears** | Seconds counted from the visitor's first scroll, tap, key or mouse move; when opening on leaving, the time spent on the page first. |
+| **Opens** | After the delay, or when the visitor is leaving. |
+| **Layout** | A window in the middle, or a side panel (a sheet from the bottom on phones). |
+| **Who sees it** | Everyone, visitors who are not logged in, or logged-in customers. |
+| **Where** | Tick boxes of page types; at least one is required. |
 | **Show again after** | Days before the same visitor sees it again. 0 shows it once per browser session. |
 | **Runs from**, **Runs until** | Leave empty for no limit. |
 | **Position** | Which campaign wins when several are due; a lower number first. |
 
-One setting sits above the campaign list:
+Settings below the campaign list:
 
 | Setting | Description |
 |---|---|
 | **Load the module stylesheet** | Switch it off when the theme styles the popup itself. |
+| **E-mail form** | Per language: the e-mail field label, the example in the field, the note a logged-in customer sees instead of the field and the message after sending; `{email}` stands for the visitor's address. |
+| **Request limits** | The time window in minutes and the number of requests accepted in it from one IP address, for one e-mail address and in the whole shop (defaults: 60 minutes, 5, 3, 300). |
 
 ## Frequently asked questions
 
@@ -100,20 +120,30 @@ A campaign whose content is nothing but an image is rendered edge to edge, witho
 padding around it.
 
 **Does it work on mobile?**
-Yes; the dialog is centred and scales to the screen width.
+Yes; the window is centred and scales to the screen width, and a side panel opens as a sheet from the
+bottom of the screen.
 
 **I changed a campaign and the shop still shows the old one.**
 Saving a campaign clears the template cache. A full-page cache in front of the shop (a hosting
 cache, a CDN) is not ours to clear, so purge it there – the dates are checked in the browser as
 well, so a cached page will not show a campaign before it starts or after it ends.
 
+**How is a file request protected?**
+The form carries the shop's token and a hidden field for form bots; by default one IP may send 5
+requests an hour, one e-mail address 3 and the whole shop 300 – change them under **Request limits**. The file is never linked from the shop: it sits under
+`var/modules/m4p_advancedpopup/`, denied to the web, and goes out only as an attachment.
+
+**Where are the consents?**
+In the `m4p_popup_lead` table: the address, the shop, the IP, the date and the wording of each consent
+the visitor ticked. Erasing a customer's data with `psgdpr` removes their requests.
+
 **What happens to campaigns when I uninstall the module?**
-Both tables are dropped, so the campaigns are gone. Export them first if you plan to reinstall.
+The tables, the images and the files are removed, so the campaigns and the requests are gone. Export them first if you plan to reinstall.
 
 ---
 
-**Keywords:** PrestaShop popup, popup campaign, announcement, call to action, marketing popup,
-scheduled banner.
+**Keywords:** PrestaShop popup, popup campaign, exit intent popup, lead magnet, PDF for e-mail,
+call to action, scheduled banner.
 
 ## License
 

@@ -6,9 +6,9 @@
         <source>Popup campaigns</source>
         <target>Popup campaigns</target>
       </trans-unit>
-      <trans-unit id="bbed05f3127ef3e858151a688a07ca6c">
-        <source>Runs popup campaigns on the shop: your own HTML with a call to action, shown after a delay, once per session.</source>
-        <target>Runs popup campaigns on the shop: your own HTML with a call to action, shown after a delay, once per session.</target>
+      <trans-unit id="891de007c257e8dc027a5618f2bde75b">
+        <source>Runs popup campaigns on the shop: your own HTML with a call to action, or a file sent for an e-mail address, shown after a delay or when the visitor is leaving.</source>
+        <target>Runs popup campaigns on the shop: your own HTML with a call to action, or a file sent for an e-mail address, shown after a delay or when the visitor is leaving.</target>
       </trans-unit>
       <trans-unit id="b718adec73e04ce3ec720dd11a06a308">
         <source>ID</source>
@@ -17,6 +17,10 @@
       <trans-unit id="9adb4e5c6804a2a51cfadb6f26b3740e">
         <source>Campaign name</source>
         <target>Campaign name</target>
+      </trans-unit>
+      <trans-unit id="a1fa27779242b4902f7ae3bdd5c6d508">
+        <source>Type</source>
+        <target>Type</target>
       </trans-unit>
       <trans-unit id="b3c5b21d2cb47cc950fd4667edaf404c">
         <source>Where</source>
@@ -66,9 +70,13 @@
         <source>Home page</source>
         <target>Home page</target>
       </trans-unit>
-      <trans-unit id="53fe74a9555de30bc10f5d967f0eca7c">
-        <source>Whole shop</source>
-        <target>Whole shop</target>
+      <trans-unit id="9d4fab1e4ffbc94a405605192870930d">
+        <source>Message with a button</source>
+        <target>Message with a button</target>
+      </trans-unit>
+      <trans-unit id="e652e410a7596741b64644b08b6633f3">
+        <source>File for an e-mail address</source>
+        <target>File for an e-mail address</target>
       </trans-unit>
       <trans-unit id="8c906340185851f5e4b8c6eed494aef4">
         <source>Popup campaign</source>
@@ -85,6 +93,18 @@
       <trans-unit id="bafd7322c6e97d25b6299b5d6fe8920b">
         <source>No</source>
         <target>No</target>
+      </trans-unit>
+      <trans-unit id="630f32089649fe93b18bd5536866df53">
+        <source>A file for an e-mail address shows a form instead of the button: the visitor gives an address and gets the file as an attachment.</source>
+        <target>A file for an e-mail address shows a form instead of the button: the visitor gives an address and gets the file as an attachment.</target>
+      </trans-unit>
+      <trans-unit id="9da8f75ec638da92f2bf7cdaadbf5590">
+        <source>Facts above the heading</source>
+        <target>Facts above the heading</target>
+      </trans-unit>
+      <trans-unit id="8efd1c1444b7ec52636539b013658838">
+        <source>Short labels separated with |, e.g. "PDF, 24 pages | deliveries until 23.12". Empty: none.</source>
+        <target>Short labels separated with |, e.g. "PDF, 24 pages | deliveries until 23.12". Empty: none.</target>
       </trans-unit>
       <trans-unit id="0101316665d4f82adaa26d86fbbb2d6e">
         <source>Heading</source>
@@ -110,6 +130,54 @@
         <source>For example https://your-shop.com/offers</source>
         <target>For example https://your-shop.com/offers</target>
       </trans-unit>
+      <trans-unit id="be53a0541a6d36f6ecb879fa2c584b08">
+        <source>Image</source>
+        <target>Image</target>
+      </trans-unit>
+      <trans-unit id="3869dc444616aaf6008be21c963b5d7c">
+        <source>JPG, PNG or WEBP up to 8 MB, landscape (16:9). Shown above the heading. Empty: no image.</source>
+        <target>JPG, PNG or WEBP up to 8 MB, landscape (16:9). Shown above the heading. Empty: no image.</target>
+      </trans-unit>
+      <trans-unit id="ef4c1069e785b9bb39b258633ef7a037">
+        <source>Remove the image</source>
+        <target>Remove the image</target>
+      </trans-unit>
+      <trans-unit id="01902c6889592a9092a9245a044f1e23">
+        <source>File to send</source>
+        <target>File to send</target>
+      </trans-unit>
+      <trans-unit id="70763bf27d5c919c13cde7c1d2abfcf0">
+        <source>File name for the customer</source>
+        <target>File name for the customer</target>
+      </trans-unit>
+      <trans-unit id="5944fa18d11b95c971bfca3f76cccf9e">
+        <source>Consent to receive the file</source>
+        <target>Consent to receive the file</target>
+      </trans-unit>
+      <trans-unit id="75bb6ccdbfd4129a4af394ed8cc56d9d">
+        <source>Required tick box. The wording is saved with every request.</source>
+        <target>Required tick box. The wording is saved with every request.</target>
+      </trans-unit>
+      <trans-unit id="e6fa58b1f7176e627b1f47b85e19c4da">
+        <source>Newsletter consent</source>
+        <target>Newsletter consent</target>
+      </trans-unit>
+      <trans-unit id="3f3d222204ee6e712b126e7963c774eb">
+        <source>Optional tick box; ticked, the address is added to the newsletter list of ps_emailsubscription. Empty: the box is not shown.</source>
+        <target>Optional tick box; ticked, the address is added to the newsletter list of ps_emailsubscription. Empty: the box is not shown.</target>
+      </trans-unit>
+      <trans-unit id="065931ecfeab141931b7036ca9a9eae8">
+        <source>Send button</source>
+        <target>Send button</target>
+      </trans-unit>
+      <trans-unit id="524c2fb5390797837cba8dd3e1552b86">
+        <source>Small print under the form</source>
+        <target>Small print under the form</target>
+      </trans-unit>
+      <trans-unit id="a40e3a601abb59fdd3f716ff36b3de6a">
+        <source>E.g. who processes the address and a link to the privacy policy.</source>
+        <target>E.g. who processes the address and a link to the privacy policy.</target>
+      </trans-unit>
       <trans-unit id="135b91672ed363451ab17b0db5609549">
         <source>Delay before it appears</source>
         <target>Delay before it appears</target>
@@ -118,9 +186,57 @@
         <source>seconds</source>
         <target>seconds</target>
       </trans-unit>
-      <trans-unit id="72974f4073c6cb862c8f427a8e96915e">
-        <source>The whole shop leaves out the cart, the checkout and the customer account.</source>
-        <target>The whole shop leaves out the cart, the checkout and the customer account.</target>
+      <trans-unit id="50480c12cb72a008658035c4f9696d3b">
+        <source>Counted from the visitor's first scroll, tap or mouse move. When the campaign opens on leaving the page: the time the visitor has to spend on the page first.</source>
+        <target>Counted from the visitor's first scroll, tap or mouse move. When the campaign opens on leaving the page: the time the visitor has to spend on the page first.</target>
+      </trans-unit>
+      <trans-unit id="03ff240476c4f2d3245dee8657081267">
+        <source>Opens</source>
+        <target>Opens</target>
+      </trans-unit>
+      <trans-unit id="80678de7dd1c0131c7877adfdc8cac5b">
+        <source>After the delay</source>
+        <target>After the delay</target>
+      </trans-unit>
+      <trans-unit id="bb309fb3b29910c80aee935fa8c01c80">
+        <source>When the visitor is leaving</source>
+        <target>When the visitor is leaving</target>
+      </trans-unit>
+      <trans-unit id="3d8d61e837a32ee51dc08c3a3da2d2fb">
+        <source>Leaving: on a computer the pointer moves out through the top of the window; on a phone the visitor scrolls back up after reading half the page.</source>
+        <target>Leaving: on a computer the pointer moves out through the top of the window; on a phone the visitor scrolls back up after reading half the page.</target>
+      </trans-unit>
+      <trans-unit id="ebd9bec4d70abc789d439c1f136b0538">
+        <source>Layout</source>
+        <target>Layout</target>
+      </trans-unit>
+      <trans-unit id="1db34392f94365d2b17407fe5d4da7a1">
+        <source>Window in the middle</source>
+        <target>Window in the middle</target>
+      </trans-unit>
+      <trans-unit id="5c8519ee2394ba05680ab4c486c1471b">
+        <source>Side panel (a sheet from the bottom on phones)</source>
+        <target>Side panel (a sheet from the bottom on phones)</target>
+      </trans-unit>
+      <trans-unit id="e9e8a4aababff87614c177f477a3fe79">
+        <source>Who sees it</source>
+        <target>Who sees it</target>
+      </trans-unit>
+      <trans-unit id="f9ae5e5c44e59f94680af569879f704a">
+        <source>Everyone</source>
+        <target>Everyone</target>
+      </trans-unit>
+      <trans-unit id="b90a698ab529a5c81a07b7e6116904f9">
+        <source>Visitors who are not logged in</source>
+        <target>Visitors who are not logged in</target>
+      </trans-unit>
+      <trans-unit id="cce078c8970bfff051ae5cc9f5d5b15e">
+        <source>Logged-in customers</source>
+        <target>Logged-in customers</target>
+      </trans-unit>
+      <trans-unit id="681c72031ee9a6529a05cb78592f0a73">
+        <source>A logged-in customer gets the file at the account's address, without the e-mail field.</source>
+        <target>A logged-in customer gets the file at the account's address, without the e-mail field.</target>
       </trans-unit>
       <trans-unit id="8b3368e8c572826f32156633c40d38cf">
         <source>Show again after</source>
@@ -149,6 +265,166 @@
       <trans-unit id="0af16098a593e9738c14f32173275d3b">
         <source>Order of campaigns; a lower number wins.</source>
         <target>Order of campaigns; a lower number wins.</target>
+      </trans-unit>
+      <trans-unit id="3499044d2ab3ce34aa88780248c24983">
+        <source>PDF up to 20 MB, for the "File for an e-mail address" type. It is never linked from the shop; the customer gets it only by e-mail.</source>
+        <target>PDF up to 20 MB, for the "File for an e-mail address" type. It is never linked from the shop; the customer gets it only by e-mail.</target>
+      </trans-unit>
+      <trans-unit id="46d55318a2cbc8c12120355e717c2532">
+        <source>A file is attached (%size% kB). Choose another one to replace it.</source>
+        <target>A file is attached (%size% kB). Choose another one to replace it.</target>
+      </trans-unit>
+      <trans-unit id="285bd6fe3821e4dee856b8657fe28c0b">
+        <source>The image was not saved. Choose a JPG, PNG or WEBP file up to 8 MB.</source>
+        <target>The image was not saved. Choose a JPG, PNG or WEBP file up to 8 MB.</target>
+      </trans-unit>
+      <trans-unit id="337ac24622fdc6f5781b4e1602f9ee4e">
+        <source>The file was not saved. Choose a PDF up to 20 MB.</source>
+        <target>The file was not saved. Choose a PDF up to 20 MB.</target>
+      </trans-unit>
+      <trans-unit id="94f55a332d231cb506254bf54b148f97">
+        <source>The campaign is not shown until it has a file to send.</source>
+        <target>The campaign is not shown until it has a file to send.</target>
+      </trans-unit>
+      <trans-unit id="01f7ac959c1e6ebbb2e0ee706a7a5255">
+        <source>Best sellers</source>
+        <target>Best sellers</target>
+      </trans-unit>
+      <trans-unit id="84be54bb4bd1b755a27d86388700d097">
+        <source>Brands</source>
+        <target>Brands</target>
+      </trans-unit>
+      <trans-unit id="ccb48f393023eee753f69208f038e0f3">
+        <source>CMS pages</source>
+        <target>CMS pages</target>
+      </trans-unit>
+      <trans-unit id="a85eba4c6c699122b2bb1387ea4813ad">
+        <source>Cart</source>
+        <target>Cart</target>
+      </trans-unit>
+      <trans-unit id="3adbdb3ac060038aa0e6e6c138ef9873">
+        <source>Category</source>
+        <target>Category</target>
+      </trans-unit>
+      <trans-unit id="bbaff12800505b22a853e8b7f4eb6a22">
+        <source>Contact</source>
+        <target>Contact</target>
+      </trans-unit>
+      <trans-unit id="7f97cdebef29e3ac0c4c541e76b9e020">
+        <source>E-mail content</source>
+        <target>E-mail content</target>
+      </trans-unit>
+      <trans-unit id="8c4dc315be41a2a8b4f7760fa0358e70">
+        <source>E-mail field label</source>
+        <target>E-mail field label</target>
+      </trans-unit>
+      <trans-unit id="0f2bc2b2041f2c289fce990ede441cf5">
+        <source>E-mail form</source>
+        <target>E-mail form</target>
+      </trans-unit>
+      <trans-unit id="2d215397ba64ff2d9052531b787ef6f5">
+        <source>E-mail subject</source>
+        <target>E-mail subject</target>
+      </trans-unit>
+      <trans-unit id="25fc4c1946d107f9f3fa7949713e0647">
+        <source>E.g. "Sent. Check your inbox at {email}."</source>
+        <target>E.g. "Sent. Check your inbox at {email}."</target>
+      </trans-unit>
+      <trans-unit id="ce97e7f9e8f5736e08fe329063b6ff92">
+        <source>Example in the e-mail field</source>
+        <target>Example in the e-mail field</target>
+      </trans-unit>
+      <trans-unit id="90fe4982ea927c423be8d4d7c2222614">
+        <source>Heading of the e-mail and the name of the attachment, e.g. "Spring catalogue". Empty: the popup heading.</source>
+        <target>Heading of the e-mail and the name of the attachment, e.g. "Spring catalogue". Empty: the popup heading.</target>
+      </trans-unit>
+      <trans-unit id="8da5e2af06a0859c5fb3f7c91dc2c970">
+        <source>Message after sending</source>
+        <target>Message after sending</target>
+      </trans-unit>
+      <trans-unit id="9ff0635f5737513b1a6f559ac2bff745">
+        <source>New products</source>
+        <target>New products</target>
+      </trans-unit>
+      <trans-unit id="98ee38832f898bfd6243645db28f62e3">
+        <source>Note for a logged-in customer</source>
+        <target>Note for a logged-in customer</target>
+      </trans-unit>
+      <trans-unit id="468483c47fd52d8799e1652e39303cc0">
+        <source>Page not found (404)</source>
+        <target>Page not found (404)</target>
+      </trans-unit>
+      <trans-unit id="195f0670f4e451e61e85cf228210465d">
+        <source>Price drops</source>
+        <target>Price drops</target>
+      </trans-unit>
+      <trans-unit id="eb763a2e313718f33f55e1f0d84df6ee">
+        <source>Product page</source>
+        <target>Product page</target>
+      </trans-unit>
+      <trans-unit id="730ea256f76179bb80e74e76d469546c">
+        <source>Protects the shop's mailbox from mass sending. Over a limit the visitor is asked to try again later.</source>
+        <target>Protects the shop's mailbox from mass sending. Over a limit the visitor is asked to try again later.</target>
+      </trans-unit>
+      <trans-unit id="a8d24e89ec16fa1eb64b8d27c4d1c3a8">
+        <source>Request limits</source>
+        <target>Request limits</target>
+      </trans-unit>
+      <trans-unit id="8aad9d58df0a4aab45d123a71964c1bb">
+        <source>Requests for one e-mail address</source>
+        <target>Requests for one e-mail address</target>
+      </trans-unit>
+      <trans-unit id="4b126e4c73959a8adb68fa7ecb6155e9">
+        <source>Requests from one IP address</source>
+        <target>Requests from one IP address</target>
+      </trans-unit>
+      <trans-unit id="39718222fbd43da73433fe74861dba39">
+        <source>Requests in the whole shop</source>
+        <target>Requests in the whole shop</target>
+      </trans-unit>
+      <trans-unit id="eb6b06cab0dd72e04c4da68d511facf2">
+        <source>Search results</source>
+        <target>Search results</target>
+      </trans-unit>
+      <trans-unit id="53b2ea81030377636c8b15445bdf38a6">
+        <source>Shown instead of the e-mail field, e.g. "We will send it to {email}."</source>
+        <target>Shown instead of the e-mail field, e.g. "We will send it to {email}."</target>
+      </trans-unit>
+      <trans-unit id="3edd307bd160eac9374b70d6f2c59e75">
+        <source>Shown under the logo and the file name; the file is attached. {file_title} – the file name, {shop_name} – the shop name, {shop_url} – the shop address. Empty: the default text.</source>
+        <target>Shown under the logo and the file name; the file is attached. {file_title} – the file name, {shop_name} – the shop name, {shop_url} – the shop address. Empty: the default text.</target>
+      </trans-unit>
+      <trans-unit id="5813ce0ec7196c492c97596718f71969">
+        <source>Sitemap</source>
+        <target>Sitemap</target>
+      </trans-unit>
+      <trans-unit id="821b8ee6937cec96c30fdafbfe836d68">
+        <source>Stores</source>
+        <target>Stores</target>
+      </trans-unit>
+      <trans-unit id="1814d65a76028fdfbadab64a5a8076df">
+        <source>Suppliers</source>
+        <target>Suppliers</target>
+      </trans-unit>
+      <trans-unit id="574d7449a363b4addfed5836bf69dfe3">
+        <source>Texts of the form in "File for an e-mail address" campaigns. {email} is replaced with the visitor's address.</source>
+        <target>Texts of the form in "File for an e-mail address" campaigns. {email} is replaced with the visitor's address.</target>
+      </trans-unit>
+      <trans-unit id="d9662188c3cdc9f65fe87415667c6ce0">
+        <source>Tick at least one page where the campaign is shown.</source>
+        <target>Tick at least one page where the campaign is shown.</target>
+      </trans-unit>
+      <trans-unit id="3d7629d24769e1db6aae87b4ceb0d5f7">
+        <source>Time window</source>
+        <target>Time window</target>
+      </trans-unit>
+      <trans-unit id="640fd0cc0ffa0316ae087652871f4486">
+        <source>minutes</source>
+        <target>minutes</target>
+      </trans-unit>
+      <trans-unit id="648aa75211dbfacd7d24a7c5932314ed">
+        <source>{file_title} – the file name above, {shop_name} – the shop name. Empty: the file name.</source>
+        <target>{file_title} – the file name above, {shop_name} – the shop name. Empty: the file name.</target>
       </trans-unit>
     </body>
   </file>

@@ -1,0 +1,6 @@
+{file_title}
+
+{mail_body_txt}
+
+{shop_name}
+{shop_url}
